@@ -1,0 +1,16 @@
+{
+    "best_model": "IsolationForest",
+    "f1_score": 0.8138957816377171,
+    "precision": 0.6861924686192469,
+    "recall": 1.0,
+    "features": [
+        "duration",
+        "charge",
+        "hour",
+        "dayofweek",
+        "month",
+        "call_direction_enc"
+    ],
+    "n_train_samples": 65814,
+    "n_test_samples": 16454
+}
