@@ -1,6 +1,12 @@
 # Telecom Anomaly Detection System
 
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/tadegbayi/Anomaly-Detection-on-Telecom-Data/HEAD?filepath=Telecom_Anomaly_Detection_Notebook.ipynb)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 A comprehensive machine learning project for detecting anomalies in telecom call data using unsupervised learning algorithms. This capstone project was developed for Rome Business School of Nigeria.
+
+**🚀 [Launch Interactive Notebook](https://mybinder.org/v2/gh/tadegbayi/Anomaly-Detection-on-Telecom-Data/HEAD?filepath=Telecom_Anomaly_Detection_Notebook.ipynb)** - Run the notebook with interactive widgets directly in your browser!
 
 ## 📋 Project Overview
 
@@ -62,13 +68,27 @@ The model uses 6 carefully selected features:
 
 ## 🚀 Getting Started
 
-### Prerequisites
+### 🌐 Run Online (No Installation Required)
+
+Click the **Launch Binder** badge at the top to run the notebook with full interactivity in your browser:
+
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/tadegbayi/Anomaly-Detection-on-Telecom-Data/HEAD?filepath=Telecom_Anomaly_Detection_Notebook.ipynb)
+
+**Features available in Binder:**
+- ✅ Full interactive monthly analysis dashboard
+- ✅ All visualizations and widgets work seamlessly
+- ✅ No local installation needed
+- ⏱️ Initial load may take 1-2 minutes
+
+### 💻 Run Locally
+
+#### Prerequisites
 
 ```bash
 Python 3.12.4 or higher
 ```
 
-### Required Libraries
+#### Required Libraries
 
 ```python
 numpy
@@ -76,27 +96,29 @@ pandas
 matplotlib
 seaborn
 scikit-learn
+scipy
 joblib
+ipywidgets
 ```
 
-### Installation
+#### Installation
 
 1. Clone the repository:
 ```bash
-git clone <your-repository-url>
-cd "Capstone Project"
+git clone https://github.com/tadegbayi/Anomaly-Detection-on-Telecom-Data.git
+cd "Anomaly-Detection-on-Telecom-Data"
 ```
 
 2. Install dependencies:
 ```bash
-pip install numpy pandas matplotlib seaborn scikit-learn joblib
+pip install -r requirements.txt
 ```
 
 3. Ensure data files are present:
    - `Telecom_Data_2024.csv`
    - `Telecom_Data_2025.csv`
 
-### Running the Project
+#### Running the Project
 
 Open and run the Jupyter notebook:
 ```bash
@@ -104,6 +126,19 @@ jupyter notebook Telecom_Anomaly_Detection_Notebook.ipynb
 ```
 
 Or run all cells in sequence within VS Code or JupyterLab.
+
+## ✨ Interactive Features
+
+This notebook includes an **Interactive Monthly Analysis Dashboard** that allows you to:
+- 🎯 Select any month from January to November 2025
+- 📊 View comprehensive statistics and visualizations dynamically
+- 🔍 Analyze anomaly patterns for specific time periods
+- 📈 Compare trends across different months
+
+**Note:** The interactive dashboard works in:
+- ✅ Local Jupyter/VS Code environments
+- ✅ Binder (cloud-based)
+- ❌ GitHub static view (shows code and last saved output only)
 
 ## 📈 Results
 
